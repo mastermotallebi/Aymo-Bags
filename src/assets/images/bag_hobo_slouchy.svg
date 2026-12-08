@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#FAF5EE"/>
+  <ellipse cx="200" cy="248" rx="108" ry="12" fill="#E6D9CA"/>
+  <!-- Soft Braided Strap -->
+  <path d="M126 118 C126 42, 274 42, 274 118" stroke="#6E5A4C" stroke-width="14" stroke-linecap="round"/>
+  <path d="M126 118 C126 48, 274 48, 274 118" stroke="#8E7868" stroke-width="6" stroke-dasharray="10 8" stroke-linecap="round"/>
+  <!-- Gold Rings -->
+  <circle cx="126" cy="122" r="9" stroke="#C49B66" stroke-width="4" fill="#FAF5EE"/>
+  <circle cx="274" cy="122" r="9" stroke="#C49B66" stroke-width="4" fill="#FAF5EE"/>
+  <!-- Slouchy Hobo Body -->
+  <path d="M112 124 C146 146, 254 146, 288 124 C308 164, 308 214, 282 232 C244 248, 156 248, 118 232 C92 214, 92 164, 112 124 Z" fill="#8C7767"/>
+  <!-- Drape Fold Shadow -->
+  <path d="M124 146 C158 178, 242 178, 276 146" stroke="#6E5A4C" stroke-width="3" stroke-linecap="round" stroke-opacity="0.55"/>
+  <path d="M140 182 C176 202, 224 202, 260 182" stroke="#6E5A4C" stroke-width="2.5" stroke-linecap="round" stroke-opacity="0.4"/>
+  <!-- Subtle Gold Tag -->
+  <rect x="188" y="148" width="24" height="10" rx="3" fill="#C49B66"/>
+</svg>

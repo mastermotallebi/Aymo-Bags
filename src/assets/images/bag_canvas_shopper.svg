@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <rect width="400" height="300" rx="24" fill="#FAF5EE"/>
+  <ellipse cx="200" cy="252" rx="106" ry="11" fill="#E6D9CA"/>
+  <!-- Leather Handles -->
+  <path d="M148 110 C148 54, 252 54, 252 110" stroke="#7A492A" stroke-width="10" stroke-linecap="round"/>
+  <!-- Canvas Body -->
+  <path d="M104 108 L296 108 L280 238 C278 245, 272 248, 262 248 L138 248 C128 248, 122 245, 120 238 Z" fill="#EFE6D8" stroke="#C8B9A6" stroke-width="2"/>
+  <!-- Leather Bottom Trim -->
+  <path d="M116 202 L284 202 L280 238 C278 245, 272 248, 262 248 L138 248 C128 248, 122 245, 120 238 Z" fill="#8C5835"/>
+  <!-- Vertical Leather Straps -->
+  <rect x="142" y="108" width="12" height="94" fill="#7A492A"/>
+  <rect x="246" y="108" width="12" height="94" fill="#7A492A"/>
+  <!-- Gold Rivets -->
+  <circle cx="148" cy="120" r="3" fill="#D5AE78"/>
+  <circle cx="252" cy="120" r="3" fill="#D5AE78"/>
+  <!-- Minimalist Leather Tag -->
+  <rect x="176" y="138" width="48" height="22" rx="4" fill="#D5AE78" stroke="#8C5835" stroke-width="1.5"/>
+</svg>
